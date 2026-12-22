@@ -1,0 +1,30 @@
+id: 50800050557-1
+workflow: knowledge-librarian
+trigger: schedule
+started_at: '2026-12-21T12:25:01Z'
+ended_at: '2026-12-21T12:32:44Z'
+commit: 593022f5bfa5b18b820db03e0188a6b88106769e
+work_list: sha256:287c9c79e5414a419850413f53d357f6e55ffb5e1cce569b74affe83d1fe7430
+patch_file: sha256:25a9395fb0074241458db75eef8a4fd31d3f4db0c8b5b78de2a8d6ce719d31ac
+agents:
+- role: skill
+  name: ktl-librarian
+  version: 0.77.0
+- role: harness
+  name: npx -y @anthropic-ai/claude-code@2.1.281 --permission-mode dontAsk --allowedTools
+    Read,Edit(/.lokf/patch.yaml),Bash(git:*),Bash(uv:*),Bash(uvx:*),Bash(just:*),Bash(bash:*)
+agent_exit: 0
+checks:
+- name: write-scope
+  result: success
+- name: pen
+  result: success
+- name: lokf-validate
+  result: success
+- name: conventions
+  result: success
+- name: provenance
+  result: success
+outcome: changed
+pull_request: 31
+url: https://github.com/lmodel/fix-sbe/actions/runs/50800050557/attempts/1
