@@ -1,5 +1,9 @@
 # Change Log
 
+## 2026-12-21
+
+* **Changed**: `website/site.toml` redirects only the old main page `/about` now; the `/elements` redirect named here is gone, and `schema/*` maps to itself.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
