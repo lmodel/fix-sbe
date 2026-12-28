@@ -1,0 +1,15 @@
+id: 52314240413-1
+workflow: knowledge-librarian
+trigger: schedule
+started_at: '2026-12-28T14:22:26Z'
+ended_at: '2026-12-28T14:22:51Z'
+commit: 805b1516f52665210ff919acaf82f8ba35416679
+agents:
+- role: skill
+  name: ktl-librarian
+  version: 0.80.0
+- role: harness
+  name: npx -y @anthropic-ai/claude-code@2.1.281 --permission-mode dontAsk --allowedTools
+    Read,Edit(/.lokf/patch.yaml),Bash(git:*),Bash(uv:*),Bash(uvx:*),Bash(just:*),Bash(bash:*)
+outcome: held
+url: https://github.com/lmodel/fix-sbe/actions/runs/52314240413/attempts/1
